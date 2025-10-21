@@ -1,0 +1,1 @@
+The code for the pre-trained foundation model for hyperspectral remote sensing comes from https://github.com/Jingtao-Li-CVer/HyperFree
